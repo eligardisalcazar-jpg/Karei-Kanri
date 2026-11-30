@@ -23,3 +23,10 @@ Listado de lavadoras disponibles y creación de reservas, implementado en tres p
 - `GET  /api/lavadoras?estado=DISPONIBLE&q=washmax`
 - `GET  /api/lavadoras/resumen`
 - `POST /api/reservas` → `{"lavadoraId":1,"nombreCliente":"Ana","fechaInicio":"2026-10-21","fechaFin":"2026-10-23"}`
+Control de versiones:
+Rama de trabajo: desarrollo.
+Proyecto: Karei Kanri.
+Herramienta utilizada: Git y GitHub.
+
+
+
